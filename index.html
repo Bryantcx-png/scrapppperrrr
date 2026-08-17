@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCNA2 SRWE Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app" id="app">
+
+  <!-- SETUP SCREEN -->
+  <section class="screen" id="screen-setup">
+    <header class="app-header">
+      <h1>CCNA2 · SRWE Practice Quiz</h1>
+      <p class="subtitle">Modules 1–16 · Switching, Routing and Wireless Essentials</p>
+    </header>
+
+    <div class="card">
+      <h2 class="card-title">Choose modules</h2>
+      <div class="module-grid" id="module-list"></div>
+      <div class="module-actions">
+        <button type="button" class="link-btn" id="select-all">Select all</button>
+        <button type="button" class="link-btn" id="select-none">Clear</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Options</h2>
+      <label class="toggle-row">
+        <span>Shuffle question order</span>
+        <input type="checkbox" id="opt-shuffle-questions" checked>
+      </label>
+      <label class="toggle-row">
+        <span>Shuffle answer choices</span>
+        <input type="checkbox" id="opt-shuffle-choices" checked>
+      </label>
+      <label class="toggle-row toggle-row-limit">
+        <span>Number of questions</span>
+        <select id="opt-limit">
+          <option value="all">All available</option>
+          <option value="10">10</option>
+          <option value="20">20</option>
+          <option value="30">30</option>
+          <option value="50">50</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="start-bar">
+      <p id="available-count" class="available-count">0 questions selected</p>
+      <button type="button" class="primary-btn" id="start-btn" disabled>Start Quiz</button>
+    </div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section class="screen hidden" id="screen-quiz">
+    <div class="quiz-topbar">
+      <button type="button" class="link-btn" id="quit-btn">← Quit</button>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <span class="progress-label" id="progress-label">1 / 1</span>
+    </div>
+
+    <div class="paper question-card">
+      <p class="module-tag" id="question-module-tag"></p>
+      <div class="paper-qblock">
+        <p class="paper-qtext">
+          <span class="paper-qnum" id="question-number"></span>
+          <span id="question-text"></span>
+        </p>
+        <p class="paper-marks" id="question-marks"></p>
+      </div>
+      <img id="question-image" class="question-image hidden" alt="Exhibit">
+      <p class="multi-hint hidden" id="multi-hint">Select all that apply</p>
+      <div class="choices" id="choices-list"></div>
+    </div>
+
+    <div class="quiz-nav">
+      <button type="button" class="primary-btn" id="next-btn" disabled>Next</button>
+    </div>
+  </section>
+
+  <!-- RECAP SCREEN -->
+  <section class="screen hidden" id="screen-recap">
+    <header class="app-header">
+      <h1>Quiz Results</h1>
+      <p class="score-line" id="score-line"></p>
+    </header>
+
+    <div id="recap-wrong-section">
+      <h2 class="recap-heading wrong">Review — Missed Questions</h2>
+      <div id="recap-wrong-list"></div>
+    </div>
+
+    <div id="recap-correct-section">
+      <h2 class="recap-heading correct">Correct Answers</h2>
+      <div id="recap-correct-list"></div>
+    </div>
+
+    <div class="start-bar static-bar">
+      <button type="button" class="primary-btn" id="restart-btn">New Quiz</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
