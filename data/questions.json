@@ -6663,18 +6663,17 @@
           "explanation": null,
           "type": "matching",
           "prompts": [
-            "DHCPREQUEST",
-            "DHCPOFFER",
-            "DHCPDISCOVER",
-            "DHCPNAK",
-            "DHCPACK"
+            "a message that is used to locate any available DHCP server on a network",
+            "a message that is used to identify the explicit server and lease offer to accept",
+            "a message that is used to acknowledge that the lease is successful",
+            "a message that is used to suggest a lease to a client"
           ],
           "options": [
-            "A message that is used to locate any available DHCP server on a network",
-            "A message that is used to suggest a lease to a client",
-            "A message that is used to identify the explicit server and lease offer to accept",
-            "A message that is used to acknowledge that the lease is successful",
-            "A message is used by a server to finalize a successful lease with a client"
+            "DHCPDISCOVER",
+            "DHCPREQUEST",
+            "DHCPACK",
+            "DHCPOFFER",
+            "DHCPNAK"
           ],
           "correct": [
             [
@@ -6688,9 +6687,6 @@
             ],
             [
               3
-            ],
-            [
-              4
             ]
           ]
         },
@@ -7326,7 +7322,7 @@
           "number": 1,
           "text": "Refer to the exhibit. What will router R1 do with a packet that has a destination IPv6 address of 2001:db8:cafe:5::1?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/Switching-Routing-and-Wireless-Essentials-Version-7.00-Final-Answers-1.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 14.4.9",
           "type": "choice",
           "choices": [
             "forward the packet out GigabitEthernet0/0",
@@ -7343,7 +7339,7 @@
           "number": 2,
           "text": "Refer to the exhibit. Currently router R1 uses an EIGRP route learned from Branch2 to reach the 10.10.0.0/16 network. Which floating static route would create a backup route to the 10.10.0.0/16 network in the event that the link between R1 and Branch2 goes down?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/Switching-Routing-and-Wireless-Essentials-Version-7.00-Final-Answers-2.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.4.1",
           "type": "choice",
           "choices": [
             "ip route 10.10.0.0 255.255.0.0 Serial 0/0/0 100",
@@ -7360,7 +7356,7 @@
           "number": 3,
           "text": "Refer to the exhibit. R1 was configured with the static route command ip route 209.165.200.224 255.255.255.224 S0/0/0 and consequently users on network 172.16.0.0/16 are unable to reach resources on the Internet. How should this static route be changed to allow user traffic from the LAN to reach the Internet?",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/sfdsgfdg5-1.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.3.1",
           "type": "choice",
           "choices": [
             "Add an administrative distance of 254.",
@@ -7377,7 +7373,7 @@
           "number": 4,
           "text": "Which option shows a correctly configured IPv4 default static route?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.3.1",
           "type": "choice",
           "choices": [
             "ip route 0.0.0.0 255.255.255.0 S0/0/0",
@@ -7394,7 +7390,7 @@
           "number": 5,
           "text": "Refer to the exhibit. Which static route command can be entered on R1 to forward traffic to the LAN connected to R2?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-01-31_201339-768x336-1.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.2.6",
           "type": "choice",
           "choices": [
             "ipv6 route 2001:db8:12:10::/64 S0/0/0",
@@ -7411,7 +7407,7 @@
           "number": 6,
           "text": "What is a method to launch a VLAN hopping attack?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.5.2",
           "type": "choice",
           "choices": [
             "introducing a rogue switch and enabling trunking",
@@ -7428,7 +7424,7 @@
           "number": 7,
           "text": "A cybersecurity analyst is using the macof tool to evaluate configurations of switches deployed in the backbone network of an organization. Which type of LAN attack is the analyst targeting during this evaluation?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.4.2",
           "type": "choice",
           "choices": [
             "VLAN hopping",
@@ -7445,7 +7441,7 @@
           "number": 8,
           "text": "Refer to the exhibit. A network administrator is configuring a router as a DHCPv6 server. The administrator issues a show ipv6 dhcp pool command to verify the configuration. Which statement explains the reason that the number of active clients is 0?",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/i210895v1n1_210895.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.3.2",
           "type": "choice",
           "choices": [
             "The default gateway address is not provided in the pool.",
@@ -7462,7 +7458,7 @@
           "number": 9,
           "text": "Refer to the exhibit. A network administrator configured routers R1 and R2 as part of HSRP group 1. After the routers have been reloaded, a user on Host1 complained of lack of connectivity to the Internet The network administrator issued the show standby brief command on both routers to verify the HSRP operations. In addition, the administrator observed the ARP table on Host1. Which entry should be seen in the ARP table on Host1 in order to gain connectivity to the Internet?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-01-31_201813-768x556-1.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 9.1.2",
           "type": "choice",
           "choices": [
             "the virtual IP address and the virtual MAC address for the HSRP group 1",
@@ -7478,7 +7474,7 @@
           "number": 10,
           "text": "Which statement is correct about how a Layer 2 switch determines how to forward frames?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.2",
           "type": "choice",
           "choices": [
             "Frame forwarding decisions are based on MAC address and port mappings in the CAM table.",
@@ -7495,7 +7491,7 @@
           "number": 11,
           "text": "Which statement describes a result after multiple Cisco LAN switches are interconnected?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.2.2",
           "type": "choice",
           "choices": [
             "The broadcast domain expands to all switches.",
@@ -7513,7 +7509,7 @@
           "number": 12,
           "text": "Refer to the exhibit. How is a frame sent from PCA forwarded to PCC if the MAC address table on switch SW1 is empty?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-01-31_202702.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "SW1 forwards the frame directly to SW2. SW2 floods the frame to all ports connected to SW2, excluding the port through which the frame entered the switch.",
@@ -7530,7 +7526,7 @@
           "number": 13,
           "text": "An administrator is trying to remove configurations from a switch. After using the command erase startup-config and reloading the switch, the administrator finds that VLANs 10 and 100 still exist on the switch. Why were these VLANs not removed?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.3.10",
           "type": "choice",
           "choices": [
             "Because these VLANs are stored in a file that is called vlan.dat that is located in flash memory, this file must be manually deleted.",
@@ -7547,7 +7543,7 @@
           "number": 14,
           "text": "Refer to the exhibit. A network administrator has connected two switches together using EtherChannel technology. If STP is running, what will be the end result?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/Switching-Routing-and-Wireless-Essentials-Version-7.00-Final-Answers-9.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 6.1.3",
           "type": "choice",
           "choices": [
             "STP will block one of the redundant links.",
@@ -7564,7 +7560,7 @@
           "number": 15,
           "text": "What is a secure configuration option for remote access to a network device?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.3.2",
           "type": "choice",
           "choices": [
             "Configure an ACL and apply it to the VTY lines.",
@@ -7581,7 +7577,7 @@
           "number": 16,
           "text": "Which wireless encryption method is the most secure?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.7.4",
           "type": "choice",
           "choices": [
             "WPA2 with AES",
@@ -7598,7 +7594,7 @@
           "number": 17,
           "text": "After attaching four PCs to the switch ports, configuring the SSID and setting authentication properties for a small office network, a technician successfully tests the connectivity of all PCs that are connected to the switch and WLAN. A firewall is then configured on the device prior to connecting it to the Internet. What type of network device includes all of the described features?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.2.3",
           "type": "choice",
           "choices": [
             "firewall appliance",
@@ -7615,7 +7611,7 @@
           "number": 18,
           "text": "Refer to the exhibit. Which static route would an IT technician enter to create a backup route to the 172.16.1.0 network that is only used if the primary RIP learned route fails?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/i282902v1n1_Routing3.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.4.1",
           "type": "choice",
           "choices": [
             "ip route 172.16.1.0 255.255.255.0 s0/0/0",
@@ -7632,7 +7628,7 @@
           "number": 19,
           "text": "Refer to the exhibit. Host A has sent a packet to host B. What will be the source MAC and IP addresses on the packet when it arrives at host B?",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/p39-prac-final-ccna2.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 14.2.2",
           "type": "choice",
           "choices": [
             "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10",
@@ -7650,7 +7646,7 @@
           "number": 20,
           "text": "Refer to the exhibit. In addition to static routes directing traffic to networks 10.10.0.0/16 and 10.20.0.0/16, Router HQ is also configured with the following command: ip route 0.0.0.0 0.0.0.0 serial 0/1/1 What is the purpose of this command?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-01-31_203919-768x465-1.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.3.1",
           "type": "choice",
           "choices": [
             "Packets that are received from the Internet will be forwarded to one of the LANs connected to R1 or R2.",
@@ -7667,7 +7663,7 @@
           "number": 21,
           "text": "What protocol or technology disables redundant paths to eliminate Layer 2 loops?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.1.2",
           "type": "choice",
           "choices": [
             "VTP",
@@ -7684,7 +7680,7 @@
           "number": 22,
           "text": "Which two VTP modes allow for the creation, modification, and deletion of VLANs on the local switch? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.3.1",
           "type": "choice",
           "choices": [
             "client",
@@ -7704,7 +7700,7 @@
           "number": 23,
           "text": "Refer to the exhibit. Based on the exhibited configuration and output, why is VLAN 99 missing?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/rx4-768x474-1.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.4.3",
           "type": "choice",
           "choices": [
             "because VLAN 99 is not a valid management VLAN",
@@ -7721,7 +7717,7 @@
           "number": 24,
           "text": "Which three steps should be taken before moving a Cisco switch to a new VTP management domain? (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.3.1",
           "type": "choice",
           "choices": [
             "Configure the switch with the name of the new management domain.",
@@ -7742,7 +7738,7 @@
           "number": 25,
           "text": "A network administrator is preparing the implementation of Rapid PVST+ on a production network. How are the Rapid PVST+ link types determined on the switch interfaces?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.3.2",
           "type": "choice",
           "choices": [
             "Link types can only be configured on access ports configured with a single VLAN.",
@@ -7759,7 +7755,7 @@
           "number": 26,
           "text": "Refer to the exhibit. All the displayed switches are Cisco 2960 switches with the same default priority and operating at the same bandwidth. Which three ports will be STP designated ports? (Choose three.)",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/rx5.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.2.6",
           "type": "choice",
           "choices": [
             "fa0/9",
@@ -7780,7 +7776,7 @@
           "number": 27,
           "text": "How will a router handle static routing differently if Cisco Express Forwarding is disabled?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.2.5",
           "type": "choice",
           "choices": [
             "It will not perform recursive lookups.",
@@ -7797,7 +7793,7 @@
           "number": 28,
           "text": "Refer to the exhibit. Which route was configured as a static route to a specific network using the next-hop address?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/rx6.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.2.1",
           "type": "choice",
           "choices": [
             "S 10.17.2.0/24 [1/0] via 10.16.2.2",
@@ -7814,7 +7810,7 @@
           "number": 29,
           "text": "Compared with dynamic routes, what are two advantages of using static routes on a router? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 14.5.1",
           "type": "choice",
           "choices": [
             "They improve netw​ork security.",
@@ -7832,7 +7828,7 @@
           "number": 30,
           "text": "What is the IPv6 prefix that is used for link-local addresses?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.5.3",
           "type": "choice",
           "choices": [
             "FF01::/8",
@@ -7849,7 +7845,7 @@
           "number": 31,
           "text": "What is the effect of entering the spanning-tree portfast configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.5.2",
           "type": "choice",
           "choices": [
             "It disables an unused port.",
@@ -7866,7 +7862,7 @@
           "number": 32,
           "text": "Which two statements are characteristics of routed ports on a multilayer switch? (Choose two.)​",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.3.1",
           "type": "choice",
           "choices": [
             "In a switched network, they are mostly configured between switches at the core and distribution layers.",
@@ -7885,7 +7881,7 @@
           "number": 33,
           "text": "Successful inter-VLAN routing has been operating on a network with multiple VLANs across multiple switches for some time. When an inter-switch trunk link fails and Spanning Tree Protocol brings up a backup trunk link, it is reported that hosts on two VLANs can access some, but not all the network resources that could be accessed previously. Hosts on all other VLANS do not have this problem. What is the most likely cause of this problem?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.4.1",
           "type": "choice",
           "choices": [
             "The protected edge port function on the backup trunk interfaces has been disabled.",
@@ -7902,7 +7898,7 @@
           "number": 34,
           "text": "Which command will start the process to bundle two physical interfaces to create an EtherChannel group via LACP?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 6.2.2",
           "type": "choice",
           "choices": [
             "interface port-channel 2",
@@ -7919,7 +7915,7 @@
           "number": 35,
           "text": "What action takes place when a frame entering a switch has a multicast destination MAC address?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "The switch will forward the frame out all ports except the incoming port.",
@@ -7936,7 +7932,7 @@
           "number": 36,
           "text": "A junior technician was adding a route to a LAN router. A traceroute to a device on the new network revealed a wrong path and unreachable status. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.2.3",
           "type": "choice",
           "choices": [
             "Verify that there is not a default route in any of the edge router routing tables.",
@@ -7953,7 +7949,7 @@
           "number": 37,
           "text": "Select the three PAgP channel establishment modes. (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 6.1.6",
           "type": "choice",
           "choices": [
             "auto",
@@ -7974,7 +7970,7 @@
           "number": 38,
           "text": "A static route has been configured on a router. However, the destination network no longer exists. What should an administrator do to remove the static route from the routing table?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.2",
           "type": "choice",
           "choices": [
             "Remove the route using the no ip route command.",
@@ -7991,7 +7987,7 @@
           "number": 39,
           "text": "Refer to the exhibit. What can be concluded about the configuration shown on R1?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/rx7.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 7.2.8",
           "type": "choice",
           "choices": [
             "R1 is configured as a DHCPv4 relay agent.",
@@ -8008,7 +8004,7 @@
           "number": 40,
           "text": "Refer to the exhibit. R1 has been configured as shown. However, PC1 is not able to receive an IPv4 address. What is the problem?​",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/rx9.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 7.2.8",
           "type": "choice",
           "choices": [
             "The ip helper-address command was applied on the wrong interface.",
@@ -8025,7 +8021,7 @@
           "number": 41,
           "text": "What two default wireless router settings can affect network security? (Choose two.)",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/i232273v1n1_232273.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.1.3",
           "type": "choice",
           "choices": [
             "The SSID is broadcast.",
@@ -8044,7 +8040,7 @@
           "number": 42,
           "text": "What is the common term given to SNMP log messages that are generated by network devices and sent to the SNMP server?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.3.2",
           "type": "choice",
           "choices": [
             "traps",
@@ -8061,7 +8057,7 @@
           "number": 43,
           "text": "A network administrator is adding a new WLAN on a Cisco 3500 series WLC. Which tab should the administrator use to create a new VLAN interface to be used for the new WLAN?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.3.7",
           "type": "choice",
           "choices": [
             "WIRELESS",
@@ -8078,7 +8074,7 @@
           "number": 44,
           "text": "A network administrator is configuring a WLAN. Why would the administrator change the default DHCP IPv4 addresses on an AP?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.1.3",
           "type": "choice",
           "choices": [
             "to restrict access to the WLAN by authorized, authenticated users only",
@@ -8095,7 +8091,7 @@
           "number": 45,
           "text": "Which two functions are performed by a WLC when using split media access control (MAC)? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.4.3",
           "type": "choice",
           "choices": [
             "packet acknowledgments and retransmissions",
@@ -8114,7 +8110,7 @@
           "number": 46,
           "text": "On what switch ports should BPDU guard be enabled to enhance STP stability?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.5.3",
           "type": "choice",
           "choices": [
             "all PortFast-enabled ports",
@@ -8131,7 +8127,7 @@
           "number": 47,
           "text": "Which network attack is mitigated by enabling BPDU guard?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.5.9",
           "type": "choice",
           "choices": [
             "rogue switches on a network",
@@ -8148,7 +8144,7 @@
           "number": 48,
           "text": "Why is DHCP snooping required when using the Dynamic ARP Inspection feature?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.4.1",
           "type": "choice",
           "choices": [
             "It relies on the settings of trusted and untrusted ports set by DHCP snooping.",
@@ -8165,7 +8161,7 @@
           "number": 49,
           "text": "Refer to the exhibit. Router R1 has an OSPF neighbor relationship with the ISP router over the 192.168.0.32 network. The 192.168.0.36 network link should serve as a backup when the OSPF link goes down. The floating static route command ip route 0.0.0.0 0.0.0.0 S0/0/1 100 was issued on R1 and now traffic is using the backup link even when the OSPF link is up and functioning. Which change should be made to the static route command so that traffic will only use the OSPF link when it is up?​",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/i210868v1n2_210868.gif",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.4.1",
           "type": "choice",
           "choices": [
             "Change the administrative distance to 120.",
@@ -8182,7 +8178,7 @@
           "number": 50,
           "text": "Refer to the exhibit. What is the metric to forward a data packet with the IPv6 destination address 2001:DB8:ACAD:E:240:BFF:FED4:9DD2?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-exam-answers.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 14.4.3",
           "type": "choice",
           "choices": [
             "90",
@@ -8201,7 +8197,7 @@
           "number": 51,
           "text": "A network administrator is configuring a new Cisco switch for remote management access. Which three items must be configured on the switch for the task? (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.1.5",
           "type": "choice",
           "choices": [
             "IP address",
@@ -8222,7 +8218,7 @@
           "number": 52,
           "text": "Refer to the exhibit. Which statement shown in the output allows router R1 to respond to stateless DHCPv6 requests?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-exam-answers-56.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.3.3",
           "type": "choice",
           "choices": [
             "ipv6 nd other-config-flag​",
@@ -8240,7 +8236,7 @@
           "number": 53,
           "text": "Refer to the exhibit. A Layer 3 switch routes for three VLANs and connects to a router for Internet connectivity. Which two configurations would be applied to the switch? (Choose two.)",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-exam-answers-57.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.3.7",
           "type": "choice",
           "choices": [
             "(config)# interface gigabitethernet1/1 (config-if)# switchport mode trunk",
@@ -8259,7 +8255,7 @@
           "number": 54,
           "text": "A technician is troubleshooting a slow WLAN and decides to use the split-the-traffic approach. Which two parameters would have to be configured to do this? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.4.3",
           "type": "choice",
           "choices": [
             "Configure the 5 GHz band for streaming multimedia and time sensitive traffic.",
@@ -8278,7 +8274,7 @@
           "number": 55,
           "text": "A company has just switched to a new ISP. The ISP has completed and checked the connection from its site to the company. However, employees at the company are not able to access the internet. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.3",
           "type": "choice",
           "choices": [
             "Verify that the static route to the server is present in the routing table.",
@@ -8295,7 +8291,7 @@
           "number": 56,
           "text": "Which information does a switch use to populate the MAC address table?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "the destination MAC address and the incoming port",
@@ -8314,7 +8310,7 @@
           "number": 57,
           "text": "Refer to the exhibit. A network administrator is reviewing the configuration of switch S1. Which protocol has been implemented to group multiple physical ports into one logical link?",
           "image": "https://itexamanswers.net/wp-content/uploads/2017/03/p23-1.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 6.1.6",
           "type": "choice",
           "choices": [
             "PAgP",
@@ -8331,7 +8327,7 @@
           "number": 58,
           "text": "Which type of static route is configured with a greater administrative distance to provide a backup route to a route learned from a dynamic routing protocol?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.4.1",
           "type": "choice",
           "choices": [
             "floating static route",
@@ -8348,7 +8344,7 @@
           "number": 59,
           "text": "What action takes place when a frame entering a switch has a unicast destination MAC address appearing in the MAC address table?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "The switch updates the refresh timer for the entry.",
@@ -8365,7 +8361,7 @@
           "number": 60,
           "text": "The exhibit shows two PCs called PC A and PC B, two routes called R1 and R2, and two switches. PC A has the address 172.16.1.1/24 and is connected to a switch and into an interface on R1 that has the IP address 172.16.1.254. PC B has the address 172.16.2.1/24 and is connected to a switch that is connected to another interface on R1 with the IP address 172.16.2.254. The serial interface on R1 has the address 172.16.3.1 and is connected to the serial interface on R2 that has the address 172.16.3.2/24. R2 is connected to the internet cloud. Which command will create a static route on R2 in order to reach PC B?",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/i246203v1n1_2107451.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.2.1",
           "type": "choice",
           "choices": [
             "R2(config)# ip route 172.16.2.1 255.255.255.0 172.16.3.1",
@@ -8382,7 +8378,7 @@
           "number": 61,
           "text": "What protocol or technology allows data to transmit over redundant switch links?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 6.1.1",
           "type": "choice",
           "choices": [
             "EtherChannel",
@@ -8399,7 +8395,7 @@
           "number": 62,
           "text": "Refer to the exhibit. Which three hosts will receive ARP requests from host A, assuming that port Fa0/4 on both switches is configured to carry traffic for multiple VLANs? (Choose three.)",
           "image": "https://itexamanswers.net/wp-content/uploads/2017/06/46.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.1.1",
           "type": "choice",
           "choices": [
             "host B",
@@ -8420,7 +8416,7 @@
           "number": 63,
           "text": "Refer to the exhibit. The network administrator configures both switches as displayed. However, host C is unable to ping host D and host E is unable to ping host F. What action should the administrator take to enable this communication?",
           "image": "https://itexamanswers.net/wp-content/uploads/2017/03/hinh5.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.5.3",
           "type": "choice",
           "choices": [
             "Associate hosts A and B with VLAN 10 instead of VLAN 1.",
@@ -8438,7 +8434,7 @@
           "number": 64,
           "text": "What is the effect of entering the shutdown configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.1.1",
           "type": "choice",
           "choices": [
             "It enables BPDU guard on a specific port.",
@@ -8455,7 +8451,7 @@
           "number": 65,
           "text": "What would be the primary reason an attacker would launch a MAC address overflow attack?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.4.2",
           "type": "choice",
           "choices": [
             "so that the switch stops forwarding traffic",
@@ -8472,7 +8468,7 @@
           "number": 66,
           "text": "During the AAA process, when will authorization be implemented?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.2.4",
           "type": "choice",
           "choices": [
             "Immediately after successful authentication against an AAA data source",
@@ -8489,7 +8485,7 @@
           "number": 67,
           "text": "A company security policy requires that all MAC addressing be dynamically learned and added to both the MAC address table and the running configuration on each switch. Which port security configuration will accomplish this?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.1.4",
           "type": "choice",
           "choices": [
             "auto secure MAC addresses",
@@ -8506,7 +8502,7 @@
           "number": 68,
           "text": "Which three Wi-Fi standards operate in the 2.4GHz range of frequencies? (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.1.4",
           "type": "choice",
           "choices": [
             "802.11a",
@@ -8526,7 +8522,7 @@
           "number": 69,
           "text": "To obtain an overview of the spanning tree status of a switched network, a network engineer issues the show spanning-tree command on a switch. Which two items of information will this command display? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.2",
           "type": "choice",
           "choices": [
             "The root bridge BID.",
@@ -8545,7 +8541,7 @@
           "number": 70,
           "text": "Refer to the exhibit. Which trunk link will not forward any traffic after the root bridge election process is complete?",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/i223534v1n1_223534.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.2",
           "type": "choice",
           "choices": [
             "Trunk1",
@@ -8562,7 +8558,7 @@
           "number": 71,
           "text": "Which method of IPv6 prefix assignment relies on the prefix contained in RA messages?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.2.1",
           "type": "choice",
           "choices": [
             "EUI-64",
@@ -8579,7 +8575,7 @@
           "number": 72,
           "text": "Which two protocols are used to provide server-based AAA authentication? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.2.3",
           "type": "choice",
           "choices": [
             "802.1x",
@@ -8598,7 +8594,7 @@
           "number": 73,
           "text": "A network administrator is configuring a WLAN. Why would the administrator disable the broadcast feature for the SSID?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.7.2",
           "type": "choice",
           "choices": [
             "to eliminate outsiders scanning for available SSIDs in the area",
@@ -8615,7 +8611,7 @@
           "number": 74,
           "text": "Which mitigation technique would prevent rogue servers from providing false IP configuration parameters to clients?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.3.2",
           "type": "choice",
           "choices": [
             "implementing port security",
@@ -8632,7 +8628,7 @@
           "number": 75,
           "text": "A network administrator configures the port security feature on a switch. The security policy specifies that each access port should allow up to two MAC addresses. When the maximum number of MAC addresses is reached, a frame with the unknown source MAC address is dropped and a notification is sent to the syslog server. Which security violation mode should be configured for each access port?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.1.6",
           "type": "choice",
           "choices": [
             "shutdown",
@@ -8649,7 +8645,7 @@
           "number": 76,
           "text": "What protocol or technology defines a group of routers, one of them defined as active and another one as standby?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 9.2.1",
           "type": "choice",
           "choices": [
             "EtherChannel",
@@ -8666,7 +8662,7 @@
           "number": 77,
           "text": "Refer to the exhibit. After attempting to enter the configuration that is shown in router RTA, an administrator receives an error and users on VLAN 20 report that they are unable to reach users on VLAN 30. What is causing the problem?",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/sdsfr43f.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.2.4",
           "type": "choice",
           "choices": [
             "There is no address on Fa0/0 to use as a default gateway.",
@@ -8683,7 +8679,7 @@
           "number": 78,
           "text": "Which three pairs of trunking modes will establish a functional trunk link between two Cisco switches? (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.5.3",
           "type": "choice",
           "choices": [
             "dynamic desirable – dynamic desirable",
@@ -8704,7 +8700,7 @@
           "number": 79,
           "text": "A technician is configuring a router for a small company with multiple WLANs and doesn’t need the complexity of a dynamic routing protocol. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 14.4.5",
           "type": "choice",
           "choices": [
             "Verify that there is not a default route in any of the edge router routing tables.",
@@ -8721,7 +8717,7 @@
           "number": 80,
           "text": "A company is deploying a wireless network in the distribution facility in a Boston suburb. The warehouse is quite large and it requires multiple access points to be used. Because some of the company devices still operate at 2.4GHz, the network administrator decides to deploy the 802.11g standard. Which channel assignments on the multiple access points will make sure that the wireless channels are not overlapping?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.5.2",
           "type": "choice",
           "choices": [
             "channels 1, 5, and 9",
@@ -8738,7 +8734,7 @@
           "number": 81,
           "text": "A network administrator of a small advertising company is configuring WLAN security by using the WPA2 PSK method. Which credential do office users need in order to connect their laptops to the WLAN?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.7.5",
           "type": "choice",
           "choices": [
             "the company username and password through Active Directory service",
@@ -8755,7 +8751,7 @@
           "number": 82,
           "text": "Refer to the exhibit. What are the possible port roles for ports A, B, C, and D in this RSTP-enabled network?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-Modules-5-6-Redundant-Networks-Exam.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.2.1",
           "type": "choice",
           "choices": [
             "alternate, designated, root, root",
@@ -8789,7 +8785,7 @@
           "number": 84,
           "text": "What mitigation plan is best for thwarting a DoS attack that is creating a MAC address table overflow?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.1.2",
           "type": "choice",
           "choices": [
             "Disable DTP.",
@@ -8806,7 +8802,7 @@
           "number": 85,
           "text": "A network engineer is troubleshooting a newly deployed wireless network that is using the latest 802.11 standards. When users access high bandwidth services such as streaming video, the wireless network performance is poor. To improve performance the network engineer decides to configure a 5 Ghz frequency band SSID and train users to use that SSID for streaming media services. Why might this solution improve the wireless network performance for that type of service?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.4.3",
           "type": "choice",
           "choices": [
             "Requiring the users to switch to the 5 GHz band for streaming media is inconvenient and will result in fewer users accessing these services.",
@@ -8823,7 +8819,7 @@
           "number": 86,
           "text": "Which DHCPv4 message will a client send to accept an IPv4 address that is offered by a DHCP server?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 7.1.3",
           "type": "choice",
           "choices": [
             "broadcast DHCPACK",
@@ -8840,7 +8836,7 @@
           "number": 87,
           "text": "Refer to the exhibit. Which destination MAC address is used when frames are sent from the workstation to the default gateway?",
           "image": "https://itexamanswers.net/wp-content/uploads/2019/12/i223091v1n1_223091.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 9.1.2",
           "type": "choice",
           "choices": [
             "MAC address of the virtual router",
@@ -8857,7 +8853,7 @@
           "number": 88,
           "text": "After a host has generated an IPv6 address by using the DHCPv6 or SLAAC process, how does the host verify that the address is unique and therefore usable?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.2.6",
           "type": "choice",
           "choices": [
             "The host sends an ICMPv6 echo request message to the DHCPv6 or SLAAC-learned address and if no reply is returned, the address is considered unique.",
@@ -8874,7 +8870,7 @@
           "number": 89,
           "text": "Which protocol adds security to remote connections?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.3.2",
           "type": "choice",
           "choices": [
             "FTP",
@@ -8892,7 +8888,7 @@
           "number": 90,
           "text": "Refer to the exhibit. A network administrator is verifying the configuration of inter-VLAN routing. Users complain that PC2 cannot communicate with PC1. Based on the output, what is the possible cause of the problem?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-44.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.4.6",
           "type": "choice",
           "choices": [
             "Gi0/0 is not configured as a trunk port.",
@@ -8910,7 +8906,7 @@
           "number": 91,
           "text": "Refer to the exhibit. A network administrator is configuring inter-VLAN routing on a network. For now, only one VLAN is being used, but more will be added soon. What is the missing parameter that is shown as the highlighted question mark in the graphic?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-74.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.2.4",
           "type": "choice",
           "choices": [
             "It identifies the subinterface.",
@@ -8928,7 +8924,7 @@
           "number": 92,
           "text": "What network attack seeks to create a DoS for clients by preventing them from being able to obtain a DHCP lease?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.5.5",
           "type": "choice",
           "choices": [
             "IP address spoofing",
@@ -8945,7 +8941,7 @@
           "number": 93,
           "text": "Refer to the exhibit. If the IP addresses of the default gateway router and the DNS server are correct, what is the configuration problem?",
           "image": "https://itexamanswers.net/wp-content/uploads/2016/02/the-IP-addresses-of-the-default-gateway-router-and-the-DNS-server-are-correct-what-is-the-configuration-pr.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 7.2.2",
           "type": "choice",
           "choices": [
             "The DNS server and the default gateway router should be in the same subnet.",
@@ -8962,7 +8958,7 @@
           "number": 94,
           "text": "Refer to the exhibit. A network administrator has added a new subnet to the network and needs hosts on that subnet to receive IPv4 addresses from the DHCPv4 server. What two commands will allow hosts on the new subnet to receive addresses from the DHCP4 server? (Choose two.)",
           "image": "https://itexamanswers.net/wp-content/uploads/2017/07/2017-07-05_183851-1.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 7.2.8",
           "type": "choice",
           "choices": [
             "R1(config-if)# ip helper-address 10.2.0.250",
@@ -8982,7 +8978,7 @@
           "number": 95,
           "text": "What protocol or technology uses source IP to destination IP as a load-balancing mechanism?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 6.1.3",
           "type": "choice",
           "choices": [
             "VTP",
@@ -8999,7 +8995,7 @@
           "number": 96,
           "text": "What protocol should be disabled to help mitigate VLAN attacks?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.2.2",
           "type": "choice",
           "choices": [
             "CDP",
@@ -9016,7 +9012,7 @@
           "number": 97,
           "text": "What protocol or technology requires switches to be in server mode or client mode?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.3.1",
           "type": "choice",
           "choices": [
             "EtherChannel",
@@ -9033,7 +9029,7 @@
           "number": 98,
           "text": "What are two reasons a network administrator would segment a network with a Layer 2 switch? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.2.3",
           "type": "choice",
           "choices": [
             "to create fewer collision domains",
@@ -9053,7 +9049,7 @@
           "number": 99,
           "text": "What command will enable a router to begin sending messages that allow it to configure a link-local address without using an IPv6 DHCP server?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.2.2",
           "type": "choice",
           "choices": [
             "a static route",
@@ -9070,7 +9066,7 @@
           "number": 100,
           "text": "A network administrator is using the router-on-a-stick model to configure a switch and a router for inter-VLAN routing. What configuration should be made on the switch port that connects to the router?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.1.3",
           "type": "choice",
           "choices": [
             "Configure it as a trunk port and allow only untagged traffic.",
@@ -9087,7 +9083,7 @@
           "number": 101,
           "text": "What are three techniques for mitigating VLAN attacks? (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.2.2",
           "type": "choice",
           "choices": [
             "Use private VLANs.",
@@ -9108,7 +9104,7 @@
           "number": 102,
           "text": "In which situation would a technician use the show interfaces switch command?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.2.6",
           "type": "choice",
           "choices": [
             "to determine if remote access is enabled",
@@ -9125,7 +9121,7 @@
           "number": 103,
           "text": "What is a drawback of the local database method of securing device access that can be solved by using AAA with centralized servers?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.2.1",
           "type": "choice",
           "choices": [
             "There is no ability to provide accountability.",
@@ -9142,7 +9138,7 @@
           "number": 104,
           "text": "What action does a DHCPv4 client take if it receives more than one DHCPOFFER from multiple DHCP servers?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 7.1.3",
           "type": "choice",
           "choices": [
             "It sends a DHCPREQUEST that identifies which lease offer the client is accepting.",
@@ -9159,7 +9155,7 @@
           "number": 105,
           "text": "Refer to the exhibit. The network administrator is configuring the port security feature on switch SWC. The administrator issued the command show port-security interface fa 0/2 to verify the configuration. What can be concluded from the output that is shown? (Choose three.)",
           "image": "https://itexamanswers.net/wp-content/uploads/2019/12/112_2022-06-24_113833.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.1.3",
           "type": "choice",
           "choices": [
             "Three security violations have been detected on this interface.",
@@ -9180,7 +9176,7 @@
           "number": 106,
           "text": "What method of wireless authentication is dependent on a RADIUS authentication server?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.7.7",
           "type": "choice",
           "choices": [
             "WEP",
@@ -9197,7 +9193,7 @@
           "number": 107,
           "text": "A network administrator has found a user sending a double-tagged 802.1Q frame to a switch. What is the best solution to prevent this type of attack?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.5.3",
           "type": "choice",
           "choices": [
             "The native VLAN number used on any trunk should be one of the active data VLANs.",
@@ -9214,7 +9210,7 @@
           "number": 108,
           "text": "Refer to the exhibit. Which two conclusions can be drawn from the output? (Choose two.)",
           "image": "https://itexamanswers.net/wp-content/uploads/2017/03/i221267v1n1_item2.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 6.3.1",
           "type": "choice",
           "choices": [
             "The EtherChannel is down.",
@@ -9233,7 +9229,7 @@
           "number": 109,
           "text": "On a Cisco 3504 WLC Summary page ( Advanced > Summary ), which tab allows a network administrator to configure a particular WLAN with a WPA2 policy?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.2.6",
           "type": "choice",
           "choices": [
             "WLANs",
@@ -9250,7 +9246,7 @@
           "number": 110,
           "text": "Refer to the exhibit. A network engineer is configuring IPv6 routing on the network. Which command issued on router HQ will configure a default route to the Internet to forward packets to an IPv6 destination network that is not listed in the routing table?​",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-04-28_073221.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.3.1",
           "type": "choice",
           "choices": [
             "ipv6 route ::/0 serial 0/0/0",
@@ -9267,7 +9263,7 @@
           "number": 111,
           "text": "Users are complaining of sporadic access to the internet every afternoon. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 16.2.1",
           "type": "choice",
           "choices": [
             "Create static routes to all internal networks and a default route to the internet.",
@@ -9284,7 +9280,7 @@
           "number": 112,
           "text": "What action takes place when the source MAC address of a frame entering a switch appears in the MAC address table associated with a different port?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "The switch purges the entire MAC address table.",
@@ -9301,7 +9297,7 @@
           "number": 113,
           "text": "A network administrator is configuring a WLAN. Why would the administrator use a WLAN controller?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.4.2",
           "type": "choice",
           "choices": [
             "to centralize management of multiple WLANs",
@@ -9318,7 +9314,7 @@
           "number": 114,
           "text": "A new Layer 3 switch is connected to a router and is being configured for interVLAN routing. What are three of the five steps required for the configuration? (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.3.3",
           "type": "choice",
           "choices": [
             "enabling IP routing",
@@ -9340,7 +9336,7 @@
           "number": 115,
           "text": "Which three statements accurately describe duplex and speed settings on Cisco 2960 switches? (Choose three.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.2.2",
           "type": "choice",
           "choices": [
             "An autonegotiation failure can result in connectivity issues.",
@@ -9361,7 +9357,7 @@
           "number": 116,
           "text": "Refer to the exhibit. A network administrator configures R1 for inter-VLAN routing between VLAN 10 and VLAN 20. However, the devices in VLAN 10 and VLAN 20 cannot communicate. Based on the configuration in the exhibit, what is a possible cause for the problem?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/2021-12-19_221231.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 4.2.4",
           "type": "choice",
           "choices": [
             "The port Gi0/0 should be configured as trunk port.",
@@ -9378,7 +9374,7 @@
           "number": 117,
           "text": "A network administrator uses the spanning-tree portfast bpduguard default global configuration command to enable BPDU guard on a switch. However, BPDU guard is not activated on all access ports. What is the cause of the issue?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.5.3",
           "type": "choice",
           "choices": [
             "BPDU guard needs to be activated in the interface configuration command mode.",
@@ -9395,7 +9391,7 @@
           "number": 118,
           "text": "Which two types of spanning tree protocols can cause suboptimal traffic flows because they assume only one spanning-tree instance for the entire bridged network? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.3.1",
           "type": "choice",
           "choices": [
             "MSTP",
@@ -9414,7 +9410,7 @@
           "number": 119,
           "text": "Refer to the exhibit. A network administrator is configuring the router R1 for IPv6 address assignment. Based on the partial configuration, which IPv6 global unicast address assignment scheme does the administrator intend to implement?",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/i282171v1n1_282171.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.3.5",
           "type": "choice",
           "choices": [
             "stateful",
@@ -9431,7 +9427,7 @@
           "number": 120,
           "text": "A WLAN engineer deploys a WLC and five wireless APs using the CAPWAP protocol with the DTLS feature to secure the control plane of the network devices. While testing the wireless network, the WLAN engineer notices that data traffic is being exchanged between the WLC and the APs in plain-text and is not being encrypted. What is the most likely reason for this?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.4.4",
           "type": "choice",
           "choices": [
             "DTLS only provides data security through authentication and does not provide encryption for data moving between a wireless LAN controller (WLC) and an access point (AP).",
@@ -9448,7 +9444,7 @@
           "number": 121,
           "text": "A new switch is to be added to an existing network in a remote office. The network administrator does not want the technicians in the remote office to be able to add new VLANs to the switch, but the switch should receive VLAN updates from the VTP domain. Which two steps must be performed to configure VTP on the new switch to meet these conditions? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.3.1",
           "type": "choice",
           "choices": [
             "Configure the new switch as a VTP client.",
@@ -9467,7 +9463,7 @@
           "number": 122,
           "text": "Refer to the exhibit. Consider that the main power has just been restored. PC3 issues a broadcast IPv4 DHCP request. To which port will SW1 forward this request?​",
           "image": "https://itexamanswers.net/wp-content/uploads/2020/01/i245718v1n1_1.png",
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "to Fa0/1, Fa0/2, and Fa0/3 only",
@@ -9485,7 +9481,7 @@
           "number": 123,
           "text": "What action takes place when the source MAC address of a frame entering a switch is not in the MAC address table?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "The switch adds a MAC address table entry for the destination MAC address and the egress port.",
@@ -9502,7 +9498,7 @@
           "number": 124,
           "text": "Employees are unable to connect to servers on one of the internal networks. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.5.2",
           "type": "choice",
           "choices": [
             "Use the “show ip interface brief” command to see if an interface is down.",
@@ -9519,7 +9515,7 @@
           "number": 125,
           "text": "What is the effect of entering the ip dhcp snooping configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.3.3",
           "type": "choice",
           "choices": [
             "It enables DHCP snooping globally on a switch.",
@@ -9536,7 +9532,7 @@
           "number": 126,
           "text": "An administrator notices that large numbers of packets are being dropped on one of the branch routers. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 16.2.1",
           "type": "choice",
           "choices": [
             "Create static routes to all internal networks and a default route to the internet.",
@@ -9553,7 +9549,7 @@
           "number": 127,
           "text": "What are two switch characteristics that could help alleviate network congestion? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.2.3",
           "type": "choice",
           "choices": [
             "fast internal switching",
@@ -9572,7 +9568,7 @@
           "number": 128,
           "text": "What is a result of connecting two or more switches together?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.2.2",
           "type": "choice",
           "choices": [
             "The number of broadcast domains is increased.",
@@ -9606,7 +9602,7 @@
           "number": 130,
           "text": "Branch users were able to access a site in the morning but have had no connectivity with the site since lunch time. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 16.2.3",
           "type": "choice",
           "choices": [
             "Verify that the static route to the server is present in the routing table.",
@@ -9623,7 +9619,7 @@
           "number": 131,
           "text": "What is the effect of entering the switchport port-security configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.1.3",
           "type": "choice",
           "choices": [
             "It dynamically learns the L2 address and copies it to the running configuration.",
@@ -9640,7 +9636,7 @@
           "number": 132,
           "text": "A network administrator is configuring a WLAN. Why would the administrator use multiple lightweight APs?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 13.2.2",
           "type": "choice",
           "choices": [
             "to centralize management of multiple WLANs",
@@ -9679,7 +9675,7 @@
           "number": 134,
           "text": "A network administrator is configuring a WLAN. Why would the administrator use RADIUS servers on the network?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.7.7",
           "type": "choice",
           "choices": [
             "to centralize management of multiple WLANs",
@@ -9696,7 +9692,7 @@
           "number": 135,
           "text": "What is the effect of entering the switchport mode access configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.2.2",
           "type": "choice",
           "choices": [
             "It enables BPDU guard on a specific port.",
@@ -9713,7 +9709,7 @@
           "number": 136,
           "text": "A network administrator has configured a router for stateless DHCPv6 operation. However, users report that workstations are not receiving DNS server information. Which two router configuration lines should be verified to ensure that stateless DHCPv6 service is properly configured? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.3.3",
           "type": "choice",
           "choices": [
             "The domain-name line is included in the ipv6 dhcp pool section.",
@@ -9749,7 +9745,7 @@
           "number": 138,
           "text": "Refer to the exhibit. An administrator is attempting to install an IPv6 static route on router R1 to reach the network attached to router R2. After the static route command is entered, connectivity to the network is still failing. What error has been made in the static route configuration?",
           "image": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-17_100010.jpg",
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.1.2",
           "type": "choice",
           "choices": [
             "The next hop address is incorrect.",
@@ -9766,7 +9762,7 @@
           "number": 139,
           "text": "What action takes place when a frame entering a switch has a unicast destination MAC address that is not in the MAC address table?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "The switch updates the refresh timer for the entry.",
@@ -9800,7 +9796,7 @@
           "number": 141,
           "text": "What is the effect of entering the ip arp inspection vlan 10 configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.4.2",
           "type": "choice",
           "choices": [
             "It specifies the maximum number of L2 addresses allowed on a port.",
@@ -9817,7 +9813,7 @@
           "number": 142,
           "text": "What protocol or technology manages trunk negotiations between switches?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.5.1",
           "type": "choice",
           "choices": [
             "VTP",
@@ -9834,7 +9830,7 @@
           "number": 143,
           "text": "A network administrator is configuring a WLAN. Why would the administrator apply WPA2 with AES to the WLAN?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.7.6",
           "type": "choice",
           "choices": [
             "to reduce the risk of unauthorized APs being added to the network",
@@ -9851,7 +9847,7 @@
           "number": 144,
           "text": "Users on a LAN are unable to get to a company web server but are able to get elsewhere. What should be done or checked?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 16.2.3",
           "type": "choice",
           "choices": [
             "Ensure that the old default route has been removed from the company edge routers.",
@@ -9868,7 +9864,7 @@
           "number": 145,
           "text": "What IPv6 prefix is designed for link-local communication?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 1.5.3",
           "type": "choice",
           "choices": [
             "2001::/3",
@@ -9885,7 +9881,7 @@
           "number": 146,
           "text": "What is the effect of entering the ip dhcp snooping limit rate 6 configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.3.3",
           "type": "choice",
           "choices": [
             "It displays the IP-to-MAC address associations for switch interfaces.",
@@ -9919,7 +9915,7 @@
           "number": 148,
           "text": "What is the effect of entering the ip arp inspection validate src-mac configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.4.3",
           "type": "choice",
           "choices": [
             "It checks the source L2 address in the Ethernet header against the sender L2 address in the ARP body.",
@@ -9936,7 +9932,7 @@
           "number": 149,
           "text": "What protocol or technology is a Cisco proprietary protocol that is automatically enabled on 2960 switches?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.5.1",
           "type": "choice",
           "choices": [
             "DTP",
@@ -9953,7 +9949,7 @@
           "number": 150,
           "text": "What address and prefix length is used when configuring an IPv6 default static route?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.3.1",
           "type": "choice",
           "choices": [
             "::/0",
@@ -9970,7 +9966,7 @@
           "number": 151,
           "text": "What are two characteristics of Cisco Express Forwarding (CEF)? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 14.2.3",
           "type": "choice",
           "choices": [
             "When a packet arrives on a router interface, it is forwarded to the control plane where the CPU matches the destination address with a matching routing table entry.",
@@ -9989,7 +9985,7 @@
           "number": 152,
           "text": "Which term describes the role of a Cisco switch in the 802.1X port-based access control?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.2.6",
           "type": "choice",
           "choices": [
             "agent",
@@ -10006,7 +10002,7 @@
           "number": 153,
           "text": "Which Cisco solution helps prevent ARP spoofing and ARP poisoning attacks?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 10.3.3",
           "type": "choice",
           "choices": [
             "Dynamic ARP Inspection",
@@ -10023,7 +10019,7 @@
           "number": 154,
           "text": "What is an advantage of PVST+?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.3.1",
           "type": "choice",
           "choices": [
             "PVST+ optimizes performance on the network through autoselection of the root bridge.",
@@ -10040,7 +10036,7 @@
           "number": 155,
           "text": "What protocol or technology uses a standby router to assume packet-forwarding responsibility if the active router fails?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 9.2.1",
           "type": "choice",
           "choices": [
             "EtherChannel",
@@ -10057,7 +10053,7 @@
           "number": 156,
           "text": "What is the effect of entering the show ip dhcp snooping binding configuration command on a switch?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.3.4",
           "type": "choice",
           "choices": [
             "It switches a trunk port to access mode.",
@@ -10074,7 +10070,7 @@
           "number": 157,
           "text": "What action takes place when the source MAC address of a frame entering a switch is in the MAC address table?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 2.1.3",
           "type": "choice",
           "choices": [
             "The switch forwards the frame out of the specified port.",
@@ -10091,7 +10087,7 @@
           "number": 158,
           "text": "A small publishing company has a network design such that when a broadcast is sent on the LAN, 200 devices receive the transmitted broadcast. How can the network administrator reduce the number of devices that receive broadcast traffic?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 3.1.2",
           "type": "choice",
           "choices": [
             "Add more switches so that fewer devices are on a particular switch.",
@@ -10108,7 +10104,7 @@
           "number": 159,
           "text": "What defines a host route on a Cisco router?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.5.1",
           "type": "choice",
           "choices": [
             "The link-local address is added automatically to the routing table as an IPv6 host route.",
@@ -10125,7 +10121,7 @@
           "number": 160,
           "text": "What else is required when configuring an IPv6 static route using a next-hop link-local address?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 15.2.6",
           "type": "choice",
           "choices": [
             "administrative distance",
@@ -10142,7 +10138,7 @@
           "number": 161,
           "text": "A technician is configuring a wireless network for a small business using a SOHO wireless router. Which two authentication methods are used, if the router is configured with WPA2? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.7.5",
           "type": "choice",
           "choices": [
             "personal",
@@ -10161,7 +10157,7 @@
           "number": 162,
           "text": "Which mitigation technique would prevent rogue servers from providing false IPv6 configuration parameters to clients?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 11.6.2",
           "type": "choice",
           "choices": [
             "enabling DHCPv6 Guard",
@@ -10178,7 +10174,7 @@
           "number": 163,
           "text": "A PC has sent an RS message to an IPv6 router attached to the same network. Which two pieces of information will the router send to the client? (Choose two.)",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 8.2.4",
           "type": "choice",
           "choices": [
             "prefix length",
@@ -10198,7 +10194,7 @@
           "number": 164,
           "text": "While attending a conference, participants are using laptops for network connectivity. When a guest speaker attempts to connect to the network, the laptop fails to display any available wireless networks. The access point must be operating in which mode?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 12.3.7",
           "type": "choice",
           "choices": [
             "mixed",
@@ -10215,7 +10211,7 @@
           "number": 165,
           "text": "Which three components are combined to form a bridge ID?",
           "image": null,
-          "explanation": null,
+          "explanation": "Explanation: Topic 5.2.1",
           "type": "choice",
           "choices": [
             "extended system ID",
@@ -10230,6 +10226,299 @@
             3,
             4
           ]
+        },
+        {
+          "id": "final-manual-93",
+          "text": "Match the purpose with its DHCP message type. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "a message that is used to locate any available DHCP server on a network",
+            "a message that is used to identify the explicit server and lease offer to accept",
+            "a message that is used to acknowledge that the lease is successful",
+            "a message that is used to suggest a lease to a client"
+          ],
+          "options": [
+            "DHCPDISCOVER",
+            "DHCPREQUEST",
+            "DHCPACK",
+            "DHCPOFFER",
+            "DHCPNAK"
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "explanation": "Explanation: Topic 7.1.3",
+          "number": 166
+        },
+        {
+          "id": "final-manual-97",
+          "text": "Match each DHCP message type with its description. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "a client initiating a message to find a DHCP server",
+            "a DHCP server responding to the initial request by a client",
+            "the client accepting the IP address provided by the DHCP server",
+            "the DHCP server confirming that the address lease has been accepted"
+          ],
+          "options": [
+            "DHCPDISCOVER",
+            "DHCPOFFER",
+            "DHCPREQUEST",
+            "DHCPACK",
+            "DHCPNACK"
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "explanation": "Explanation: Topic 7.1.3",
+          "number": 167
+        },
+        {
+          "id": "final-manual-108",
+          "text": "Match the DHCP message types to the order of the DHCPv4 process. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "Step 1",
+            "Step 2",
+            "Step 3",
+            "Step 4"
+          ],
+          "options": [
+            "DHCPDISCOVER",
+            "DHCPOFFER",
+            "DHCPREQUEST",
+            "DHCPACK",
+            "DHCPREPLY",
+            "DHCPINFORMATION-REQUEST"
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "explanation": "Explanation: Topic 7.1.3\nThe broadcast DHCPDISCOVER message finds DHCPv4 servers on the network. When the DHCPv4 server receives a DHCPDISCOVER message, it reserves an available IPv4 address to lease to the client and sends the unicast DHCPOFFER message to the requesting client. When the client receives the DHCPOFFER from the server, it sends back a DHCPREQUEST. On receiving the DHCPREQUEST message the server replies with a unicast DHCPACK message. DHCPREPLY and DHCPINFORMATION-REQUEST are DHCPv6 messages.",
+          "number": 168
+        },
+        {
+          "id": "final-manual-116",
+          "text": "Match the step number to the sequence of stages that occur during the HSRP failover process. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "Step 1",
+            "Step 2",
+            "Step 3",
+            "Step 4"
+          ],
+          "options": [
+            "The forwarding router fails.",
+            "The standby router stops seeing hello messages from the forwarding router.",
+            "The standby router assumes the role of the forwarding router.",
+            "The new forwarding router assumes both the IP and MAC addresses of the virtual router.",
+            "The host initiates an ARP request."
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "explanation": "Explanation: Topic 9.1.3\nHot Standby Router Protocol (HSRP) is a Cisco-proprietary protocol that is designed to allow for transparent failover of a first-hop IPv4 device.",
+          "number": 169
+        },
+        {
+          "id": "final-manual-13",
+          "text": "Match the link state to the interface and protocol status. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "Layer 1 problem",
+            "Layer 2 problem",
+            "Disabled",
+            "Operational"
+          ],
+          "options": [
+            "down/down",
+            "up/down",
+            "administratively down",
+            "up/up"
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "explanation": "Explanation: Topic 1.2.6",
+          "number": 170
+        },
+        {
+          "id": "final-manual-16",
+          "text": "Match the description to the correct VLAN type. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "Native VLAN",
+            "Management VLAN",
+            "Default VLAN",
+            "Data VLANs"
+          ],
+          "options": [
+            "Carries untagged traffic",
+            "An IP address and subnet mask are assigned to this VLAN, allowing the switch to be accessed by HTTP, Telnet, SSH, or SNMP",
+            "All switch ports are assigned to this VLAN after initial bootup of the switch",
+            "Configured to carry user generated traffic"
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "explanation": "Explanation: Topic 3.1.3",
+          "number": 171
+        },
+        {
+          "id": "final-manual-43",
+          "text": "Match the step to each switch boot sequence description. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "Step 1",
+            "Step 2",
+            "Step 3",
+            "Step 4",
+            "Step 5",
+            "Step 6"
+          ],
+          "options": [
+            "execute POST",
+            "load the boot loader from ROM",
+            "CPU register initializations",
+            "flash file system initialization",
+            "load the IOS",
+            "transfer switch control to the IOS"
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "explanation": "Explanation: Topic 1.1.1",
+          "number": 172
+        },
+        {
+          "id": "final-manual-10",
+          "text": "Match the forwarding characteristic to its type. (Not all options are used.)",
+          "type": "matching",
+          "image": null,
+          "prompts": [
+            "appropriate for high performance computing applications",
+            "error checking before forwarding",
+            "forwarding process can begin after receiving the destination address",
+            "forwarding process only begins after receiving the entire frame",
+            "may forward invalid frames",
+            "only forwards valid frames"
+          ],
+          "options": [
+            "cut-through",
+            "store-and-forward"
+          ],
+          "correct": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "explanation": "Explanation: Topic 2.1.5",
+          "number": 173
         }
       ]
     }
