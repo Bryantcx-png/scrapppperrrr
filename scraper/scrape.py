@@ -64,7 +64,23 @@ SOURCES = [
 
 
 def clean_text(el):
-    return re.sub(r"\s+", " ", el.get_text(separator=" ", strip=True)).strip()
+    """
+    Extract visible text, collapsing incidental horizontal whitespace but
+    preserving intentional line breaks -- router CLI/exhibit output (often
+    wrapped in <pre>) and multi-command answer choices both rely on real
+    newlines in the source to stay readable as terminal-style text instead
+    of collapsing into one run-on line.
+    """
+    # No separator/strip here: get_text(separator=" ") would replace the
+    # real newline sitting at an element boundary (e.g. right before/after
+    # a <pre> block) with a plain space, undoing exactly what we're trying
+    # to preserve. Plain get_text() keeps whatever whitespace the source
+    # already has between elements.
+    text = el.get_text()
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r"[ \t]*\n[ \t]*", "\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
 
 
 def extract_balanced(s, start):

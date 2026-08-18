@@ -51,7 +51,14 @@
       "Bash(curl -sL -A Mozilla/5.0 https://itexamanswers.net/ccna-2-v7-0-final-exam-answers-full-switching-routing-and-wireless-essentials.html -o /private/tmp/claude-501/-Users-productivebryan-Documents-Software-Engineering-Networking-QUIZ/d6c8e7bb-3370-4294-90e8-b455127dfb10/scratchpad/final_article.html)",
       "Bash(curl -sL -A Mozilla/5.0 https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-final-exam-answers-10.png -o /private/tmp/claude-501/-Users-productivebryan-Documents-Software-Engineering-Networking-QUIZ/d6c8e7bb-3370-4294-90e8-b455127dfb10/scratchpad/q10_image.png)",
       "Bash(gh repo *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(git fetch *)",
+      "Bash(git merge *)",
+      "Bash(curl -sL -A Mozilla/5.0 https://itexamanswers.net/ccna-2-v7-modules-14-16-routing-concepts-and-configuration-test-online.html -o /private/tmp/claude-501/-Users-productivebryan-Documents-Software-Engineering-Networking-QUIZ/d6c8e7bb-3370-4294-90e8-b455127dfb10/scratchpad/test14-16.html)",
+      "Bash(scraper/.venv/bin/python - /private/tmp/claude-501/-Users-productivebryan-Documents-Software-Engineering-Networking-QUIZ/d6c8e7bb-3370-4294-90e8-b455127dfb10/scratchpad/test14-16.html)",
+      "Bash(scraper/.venv/bin/python - /private/tmp/claude-501/-Users-productivebryan-Documents-Software-Engineering-Networking-QUIZ/d6c8e7bb-3370-4294-90e8-b455127dfb10/scratchpad/test14-16.html /private/tmp/claude-501/-Users-productivebryan-Documents-Software-Engineering-Networking-QUIZ/d6c8e7bb-3370-4294-90e8-b455127dfb10/scratchpad/test10-13.html)"
     ]
   }
 }

@@ -268,6 +268,7 @@ html, body {
   font-size: 1.08rem;
   line-height: 1.55;
   color: var(--text);
+  white-space: pre-wrap;
 }
 
 .paper-qnum {
@@ -331,6 +332,10 @@ html, body {
   justify-content: center;
   border-radius: 50%;
   border: 2px solid transparent;
+}
+
+.choice-text {
+  white-space: pre-wrap;
 }
 
 .choice.selected {
@@ -443,18 +448,24 @@ html, body {
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--bad);
+  white-space: pre-wrap;
 }
 
 .recap-match-body {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  white-space: pre-wrap;
 }
 
 .recap-correct-inline {
   font-size: 0.85rem;
   color: var(--good);
   font-weight: 600;
+}
+
+.match-prompt {
+  white-space: pre-wrap;
 }
 
 /* Recap screen */
@@ -497,6 +508,7 @@ html, body {
   font-size: 1rem;
   line-height: 1.4;
   margin: 0;
+  white-space: pre-wrap;
 }
 
 .recap-badge {
@@ -535,6 +547,7 @@ html, body {
   background: var(--surface-2);
   display: flex;
   gap: 8px;
+  white-space: pre-wrap;
 }
 
 .recap-choice-letter {
@@ -559,6 +572,7 @@ html, body {
   font-size: 0.88rem;
   color: var(--text-dim);
   line-height: 1.5;
+  white-space: pre-wrap;
 }
 
 .recap-correct-compact {
